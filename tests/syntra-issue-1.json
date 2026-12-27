@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "issue": "https://github.com/AmitabhDey-byte/syntra-issue-lab/issues/1",
+  "baseCommit": "9277b20eff4c09868f3ee9643f43d150a5225113",
+  "criteria": [
+    {
+      "id": "c1",
+      "kind": "function",
+      "path": "src/intervals.js",
+      "language": "javascript",
+      "function": "mergeIntervals",
+      "args": [
+        [
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "function",
+      "path": "src/intervals.js",
+      "language": "javascript",
+      "function": "mergeIntervals",
+      "args": [
+        [
+          [
+            5,
+            7
+          ],
+          [
+            1,
+            5
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          7
+        ]
+      ]
+    }
+  ]
+}
