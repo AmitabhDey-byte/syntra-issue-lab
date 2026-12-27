@@ -1,0 +1,1 @@
+{"name":"syntra-issue-lab","private":true,"type":"module","scripts":{"test":"node --test tests/regression.test.js"}}
