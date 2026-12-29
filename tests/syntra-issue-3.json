@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "issue": "https://github.com/AmitabhDey-byte/syntra-issue-lab/issues/3",
+  "baseCommit": "9277b20eff4c09868f3ee9643f43d150a5225113",
+  "criteria": [
+    {
+      "id": "c1",
+      "kind": "function",
+      "path": "src/allocation.js",
+      "language": "javascript",
+      "function": "allocateCents",
+      "args": [
+        1,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "expected": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "function",
+      "path": "src/allocation.js",
+      "language": "javascript",
+      "function": "allocateCents",
+      "args": [
+        10,
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": [
+        2,
+        3,
+        5
+      ]
+    }
+  ]
+}
